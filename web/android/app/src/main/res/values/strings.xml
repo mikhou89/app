@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Qoffa</string>
+    <string name="title_activity_main">Qoffa</string>
+    <string name="package_name">tn.qoffa.app</string>
+    <string name="custom_url_scheme">tn.qoffa.app</string>
+</resources>

@@ -1,0 +1,7 @@
+{
+  "appId": "tn.qoffa.app",
+  "appName": "Qoffa",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#fbf6ee" }
+}

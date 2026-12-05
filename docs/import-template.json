@@ -1,0 +1,16 @@
+{
+  "source": "leaflet",
+  "products": [
+    {
+      "id": "aziza-harissa-380g-2026w49",
+      "name": "Harissa 380g (exemple — remplacer par le produit réel)",
+      "price": "0,000",
+      "oldPrice": null,
+      "size": "380g",
+      "url": "https://lien-vers-le-depliant-ou-la-page-produit",
+      "image": null,
+      "verifiedAt": "2026-12-05T09:00:00+01:00",
+      "category": "Épicerie"
+    }
+  ]
+}

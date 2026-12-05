@@ -1,0 +1,9 @@
+services:
+  qoffa:
+    build: .
+    restart: unless-stopped
+    ports: ["8787:8787"]
+    env_file: .env
+    volumes: ["qoffa-data:/data"]
+volumes:
+  qoffa-data:
