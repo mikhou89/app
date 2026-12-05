@@ -4,7 +4,7 @@ AI grocery and meal-planning app for Tunisian households, covering Carrefour, Az
 
 The app is in French and Tunisian Derja, with full right-to-left layout for Derja. It ships as an **installable PWA** and an **Android APK**, both built from the same code.
 
-- `dist/MIDA-1.0.0.apk` is a ready-to-install Android build, debug-signed. The steps are under "Install on your Android phone" below.
+- `dist/MIDA-1.0.0.apk` is a ready-to-install Android build (release build, signed with APK Signature Scheme v2 + v3). The steps are under "Install on your Android phone" below.
 - `npm run build` produces `out/`, a static PWA you can host anywhere over HTTPS.
 
 ---
@@ -155,7 +155,7 @@ Rows are validated and previewed with line-numbered errors. Nothing is written u
 2. Open it. When Android asks, allow **"Installer des applis inconnues"** for the app you opened it with (Files, Chrome…).
 3. Install, then open **MIDA**. Grant camera access when you first use the scanner or the receipt camera.
 
-The APK is **debug-signed**, so it can be sideloaded but not published on Play. It needs Android 8.0 (API 26) or later.
+The APK is a release build signed with a sideload key (not the Play Store). If Android says "App non installé": re-download the file (an interrupted download is the usual cause), uninstall any older MIDA, and check Android 8.0+. It needs Android 8.0 (API 26) or later.
 
 ### Rebuild the APK
 
@@ -242,7 +242,7 @@ To regenerate the icon and splash after changing `resources/`, run `npx @capacit
 - OCR accuracy depends on photo quality. Users must always review the draft before submitting.
 - The admin dashboard is in French only.
 - The local admin PIN protects one device only. Use Supabase roles for real multi-user administration.
-- Debug-signed APK; see "Release build" above.
+- The bundled APK is signed with a sideload key that is not kept in the repository; future builds with a different key require uninstalling first.
 
 ---
 
