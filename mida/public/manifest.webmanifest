@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "MIDA — Courses & repas",
+  "short_name": "MIDA",
+  "description": "Planificateur de repas et comparateur de courses pour Carrefour, Aziza et MG en Tunisie.",
+  "lang": "fr",
+  "dir": "auto",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#133a29",
+  "theme_color": "#184a33",
+  "categories": ["food", "shopping", "lifestyle"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Mon panier", "url": "/basket/", "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }] },
+    { "name": "Scanner", "url": "/scan/", "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }] }
+  ]
+}

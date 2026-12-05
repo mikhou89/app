@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f5c3f"/>
+      <stop offset="1" stop-color="#0d2a1d"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2f7350"/>
+      <stop offset="1" stop-color="#7fb394"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="0" fill="url(#bg)"/>
+  <!-- the "mida": low round Tunisian table seen from above -->
+  <circle cx="256" cy="262" r="150" fill="#faf7f0"/>
+  <circle cx="256" cy="262" r="150" fill="none" stroke="#e3a83c" stroke-width="10" stroke-dasharray="2 22" stroke-linecap="round" opacity=".9"/>
+  <circle cx="256" cy="262" r="118" fill="none" stroke="#e4dac4" stroke-width="4"/>
+  <!-- leaf -->
+  <path d="M190 318c0-86 58-142 150-150-2 92-60 152-146 152l-4-2z" fill="url(#leaf)"/>
+  <path d="M196 314c36-44 70-80 118-118" stroke="#faf7f0" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <circle cx="330" cy="318" r="16" fill="#d4623a"/>
+</svg>

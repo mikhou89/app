@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MIDA</string>
+    <string name="title_activity_main">MIDA</string>
+    <string name="package_name">tn.mida.app</string>
+    <string name="custom_url_scheme">tn.mida.app</string>
+</resources>

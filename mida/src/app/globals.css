@@ -1,0 +1,142 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/plus-jakarta-sans/index.css';
+@import '@fontsource-variable/cairo/index.css';
+@import '@fontsource/fraunces/600.css';
+@import '@fontsource/fraunces/700.css';
+
+@theme {
+  --color-forest-50: #eef5f0;
+  --color-forest-100: #d6e8dc;
+  --color-forest-200: #aed1bb;
+  --color-forest-300: #7fb394;
+  --color-forest-400: #4f8f6b;
+  --color-forest-500: #2f7350;
+  --color-forest-600: #1f5c3f;
+  --color-forest-700: #184a33;
+  --color-forest-800: #133a29;
+  --color-forest-900: #0d2a1d;
+  --color-cream: #faf7f0;
+  --color-sand: #f1ebdd;
+  --color-sand-dark: #e4dac4;
+  --color-ink: #1b2620;
+  --color-muted: #6b7a70;
+  --color-terra: #d4623a;
+  --color-terra-light: #fbe6dc;
+  --color-gold: #e3a83c;
+  --color-gold-light: #fbf0d9;
+  --font-sans: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-arabic: 'Cairo Variable', 'Tajawal', system-ui, sans-serif;
+  --radius-xl2: 1.25rem;
+  --shadow-card: 0 1px 2px rgb(13 42 29 / 0.04), 0 8px 24px -12px rgb(13 42 29 / 0.18);
+  --shadow-float: 0 12px 32px -12px rgb(13 42 29 / 0.35);
+  --animate-fade-up: fade-up 0.35s ease-out both;
+  --animate-pop: pop 0.25s ease-out both;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes pop {
+    0% { transform: scale(0.92); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+}
+
+:root {
+  color-scheme: light;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html,
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+html[lang='ar'] body,
+html[lang='ar'] .font-display {
+  font-family: var(--font-arabic);
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+/* Hide scrollbars on horizontal carousels */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+.card {
+  background: white;
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow-card);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: transform 0.12s ease, background-color 0.2s ease, opacity 0.2s;
+  user-select: none;
+}
+.btn:active { transform: scale(0.97); }
+.btn:disabled { opacity: 0.5; pointer-events: none; }
+.btn-primary { background: var(--color-forest-700); color: white; padding: 0.85rem 1.4rem; }
+.btn-primary:hover { background: var(--color-forest-800); }
+.btn-secondary { background: var(--color-forest-50); color: var(--color-forest-800); padding: 0.75rem 1.2rem; }
+.btn-ghost { color: var(--color-forest-700); padding: 0.5rem 0.75rem; }
+.btn-danger { background: #fdecea; color: #b42318; padding: 0.75rem 1.2rem; }
+
+.input {
+  width: 100%;
+  border-radius: 0.9rem;
+  border: 1.5px solid var(--color-sand-dark);
+  background: white;
+  padding: 0.75rem 0.95rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.input:focus { border-color: var(--color-forest-500); box-shadow: 0 0 0 3px rgb(47 115 80 / 0.15); }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 9999px;
+  padding: 0.45rem 0.9rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border: 1.5px solid var(--color-sand-dark);
+  background: white;
+  color: var(--color-ink);
+  transition: all 0.15s ease;
+}
+.chip[aria-pressed='true'] {
+  background: var(--color-forest-700);
+  border-color: var(--color-forest-700);
+  color: white;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #efe9dc 25%, #f7f3ea 37%, #efe9dc 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+@keyframes shimmer {
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
+
+/* RTL helpers: flip directional icons */
+[dir='rtl'] .flip-rtl { transform: scaleX(-1); }
+
+input[type='number']::-webkit-inner-spin-button { opacity: 1; }
