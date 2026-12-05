@@ -116,12 +116,13 @@ export function Toast() {
   return createPortal(<div className="toast" key={toast.id} role="status">{toast.msg}</div>, document.body);
 }
 
-export function MealArt({ recipe, className = 'meal-art', children }) {
+export function MealArt({ recipe, className = 'meal-art', credit = false, children }) {
   const img = RECIPE_IMAGES[recipe?.id];
   const hue = recipe?.hue ?? 30;
   return (
     <div className={className} style={{ background: `radial-gradient(120% 120% at 30% 20%, hsl(${hue} 85% 88%), hsl(${hue} 70% 72%))` }}>
       {img ? <img src={img.src} alt="" loading="lazy" /> : <span aria-hidden>{recipe?.emoji || '🍽️'}</span>}
+      {img && credit && <a className="credit" dir="ltr" href={img.source} target="_blank" rel="noopener noreferrer">📷 {img.credit}</a>}
       {children}
     </div>
   );

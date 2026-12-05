@@ -119,7 +119,7 @@ export function RecipeSheet({ recipeId, onClose }) {
   const people = Math.round(factor * 4 * 10) / 10;
   return (
     <Sheet open onClose={onClose}>
-      <MealArt recipe={r} className="recipe-hero" />
+      <MealArt recipe={r} className="recipe-hero" credit />
       <div className="row between" style={{ alignItems: 'flex-start' }}>
         <div>
           <h1 style={{ fontSize: 24 }}>{r[lang] || r.fr}</h1>

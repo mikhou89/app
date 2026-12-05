@@ -20,10 +20,11 @@ Installable as an Android **PWA** and as an Android **APK** (Capacitor).
 | Mobile app (PWA + Android) | `web/` | React 19, Vite 8, Zustand, Workbox, Capacitor 9 |
 | Container deployment | `Dockerfile`, `docker-compose.yml`, `.env.example` | |
 | Integration status report | `docs/INTEGRATIONS.md` | |
+| Recipe photo credits | `docs/IMAGE_CREDITS.md`, `web/public/recipes/` | |
 
 ### Features
 - **7-step onboarding** with a progress bar: household (adults, children, days, meal slots), budget (slider, presets or typed amount), equipment, cuisines and diet, allergies and restrictions, liked/disliked ingredients, supermarkets.
-- **Weekly planner** with 37 hand-written recipes, mostly Tunisian (couscous, ojja, lablabi, makrouna, rouz jerbi, kafteji, mloukhia, brik, chorba frik…) plus Mediterranean and international dishes. Each recipe has steps in French and Derja, time, difficulty, equipment and approximate nutrition.
+- **Weekly planner** with 37 hand-written recipes, mostly Tunisian (couscous, ojja, lablabi, makrouna, rouz jerbi, kafteji, mloukhia, brik, chorba frik…) plus Mediterranean and international dishes. Each recipe has steps in French and Derja, time, difficulty, equipment, approximate nutrition and, for 36 of them, a CC-licensed photo from Wikimedia Commons (credited in the app and in `docs/IMAGE_CREDITS.md`). The other four use illustrated art.
   - Respects diet (omnivore, vegetarian, pescatarian, vegan), restrictions, equipment and dislikes. Optional ingredients such as harissa or herbs are dropped; a recipe with an excluded core ingredient is rejected.
   - Variety rules: no repeats on consecutive days, protein rotation.
   - Per-meal actions: *regenerate*, *replace* (searchable picker sorted by cost), *keep/lock* (survives regeneration), *remove*, *add*.
